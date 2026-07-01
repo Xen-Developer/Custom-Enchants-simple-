@@ -1,0 +1,18 @@
+name: CustomEnchants
+version: '${project.version}'
+main: com.xen.customenchants.CustomEnchants
+api-version: '1.20'
+author: xen_
+description: NBT-backed custom item enchantments with real combat effects.
+softdepend: [PlaceholderAPI]
+
+commands:
+  customenchant:
+    description: Manage custom NBT enchants on held items.
+    usage: /customenchant <give|remove|list|info>
+    aliases: [ce, cenchant]
+
+permissions:
+  customenchants.give:
+    description: Allows giving/removing custom enchants on held items.
+    default: op

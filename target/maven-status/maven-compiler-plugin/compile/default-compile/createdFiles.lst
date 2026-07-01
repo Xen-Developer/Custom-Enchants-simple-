@@ -1,0 +1,12 @@
+com/xen/customenchants/enchant/LifestealEnchant.class
+com/xen/customenchants/enchant/ExplosiveEnchant.class
+com/xen/customenchants/manager/EnchantRegistry.class
+com/xen/customenchants/CustomEnchants.class
+com/xen/customenchants/enchant/FrostbiteEnchant.class
+com/xen/customenchants/enchant/CustomEnchant.class
+com/xen/customenchants/listener/CombatListener.class
+com/xen/customenchants/nbt/NbtKeys.class
+com/xen/customenchants/command/CustomEnchantCommand.class
+com/xen/customenchants/expansion/CustomEnchantsExpansion.class
+com/xen/customenchants/manager/ItemLoreManager.class
+com/xen/customenchants/nbt/NbtItemService.class

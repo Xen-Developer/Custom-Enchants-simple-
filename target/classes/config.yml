@@ -1,0 +1,9 @@
+# CustomEnchants configuration
+# Currently all enchant tuning (percentages, durations, radii) lives directly
+# in each enchant class under enchant/ for simplicity. This file is reserved
+# for future global toggles (e.g. disabling specific enchants server-wide).
+
+enabled-enchants:
+  lifesteal: true
+  frostbite: true
+  explosive: true
